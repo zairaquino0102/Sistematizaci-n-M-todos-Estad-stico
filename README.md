@@ -1,7 +1,6 @@
 # Sistematización y métodos Estadistico
-Repositorio en GitHub con la documentación del proceso de análisis de datos en un documento reproducible 
-# Sistematización de Métodos Estadísticos 
-## Descripción del proyecto Repositorio destinado a la documentación del proceso de análisis de datos mediante métodos estadísticos, utilizando documentos reproducibles. 
+## Descripción del proyecto 
+Repositorio destinado a la documentación del proceso de análisis de datos mediante métodos estadísticos, utilizando documentos reproducibles. 
 ## Objetivo general Sistematizar los procedimientos de análisis estadístico para facilitar la interpretación, organización y reproducción de los resultados. 
 ## Objetivos específicos 
 - Organizar y preparar bases de datos.
